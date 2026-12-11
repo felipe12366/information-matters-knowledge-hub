@@ -1,1 +1,0 @@
-document.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener('click',()=>{}));const y=document.getElementById('year');if(y)y.textContent=new Date().getFullYear();
